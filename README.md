@@ -1,4 +1,4 @@
-# Order Management REST API (Learning Edition)
+# Order Management REST API
 
 A straightforward **Java 21 + Spring Boot 4.2.0 + Spring Data JPA + PostgreSQL** backend project demonstrating clean 3-layer architecture, relational entity modeling (`orders` ↔ `order_items`), and enforced order status lifecycle transitions.
 
